@@ -1,0 +1,11 @@
+{
+  "comment": "Data of the experiment. Build with: python -m scripts.prepare_data --config configs/data/experiment.json",
+  "pretrain": {
+    "fineweb": {"registry": "fineweb", "num_shards": 4}
+  },
+  "sft": {
+    "metamathqa": {"registry": "metamathqa"},
+    "mbpp": {"registry": "mbpp"},
+    "tinygsm_big": {"registry": "tinygsm", "max_docs": 210000}
+  }
+}
