@@ -1,0 +1,35 @@
+2026-12-15 22:13:46,132 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-15 22:13:46,133 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /scratch/rrustemi/nanochat/chatsft_checkpoints/lang_200_smol_zero_v2 with step 200
+2026-12-15 22:13:46,635 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 12, 'n_head': 6, 'n_kv_head': 6, 'n_embd': 768, 'window_pattern': 'L'}
+Autodetected device type: cuda
+Model: sft:lang_200_smol_zero_v2 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [64/638] running accuracy 17.19% | 5s
+  [128/638] running accuracy 19.53% | 10s
+  [192/638] running accuracy 20.83% | 15s
+  [256/638] running accuracy 18.36% | 20s
+  [320/638] running accuracy 16.88% | 26s
+  [384/638] running accuracy 15.89% | 30s
+  [448/638] running accuracy 15.18% | 53s
+  [512/638] running accuracy 15.62% | 57s
+  [576/638] running accuracy 15.97% | 71s
+  [638/638] running accuracy 14.73% | 76s
+================================================================================
+              code/mbpp_easy:   3.30%  (n=91)
+            code/python_math:  17.50%  (n=200)
+             math/arithmetic:  21.50%  (n=200)
+             math/gsm8k_easy:   8.84%  (n=147)
+                 family code:  10.40%
+                 family math:  15.17%
+                 FINAL SCORE:  12.79
+--------------------------------------------------------------------------------
+      inference tokens: mean 160 / max 802 per problem (allowance 16,384; inference FLOPs, not charged: 3.60e+10 per problem)
+            C_pretrain: 1.022e+18 FLOPs ( 34.08% of budget)
+                 C_SFT: 8.114e+16 FLOPs (  2.70% of budget)
+                  C_RL: 0.000e+00 FLOPs (  0.00% of budget)
+               C_total: 1.104e+18 FLOPs ( 36.79% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 76s
+Wrote results/lang_200_smol_zero_v2.json
+Wrote results/lang_200_smol_zero_v2_outputs.jsonl
