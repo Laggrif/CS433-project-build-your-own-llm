@@ -1,0 +1,7 @@
+{
+  "comment": "Extra SFT sources for Michele's post-training study (code-style SFT data). Builds only these two new sources; the baseline SFT sources (gsm8k, mbpp, tinygsm, smoltalk) are reused as built by configs/data/baseline.json. Build with: python -m scripts.prepare_data --config configs/data/michele_sft.json",
+  "sft": {
+    "tinygsm_big": {"registry": "tinygsm", "max_docs": 210000},
+    "magicoder": {"registry": "magicoder"}
+  }
+}
