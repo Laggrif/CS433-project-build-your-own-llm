@@ -1,0 +1,27 @@
+2026-12-16 12:18:25,570 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-16 12:18:25,571 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /mnt/c/Users/Administrateur/Documents/EPFL/MA1/ML/CS433-project-build-your-own-llm/run/chatsft_checkpoints/post_sft_20261216_085638_tiny2_mbpp32_lr08_wd50 with step 125
+2026-12-16 12:18:29,882 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 12, 'n_head': 6, 'n_kv_head': 6, 'n_embd': 768, 'window_pattern': 'L'}
+Autodetected device type: cuda
+Model: sft:post_sft_20261216_085638_tiny2_mbpp32_lr08_wd50:000125 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [256/638] running accuracy 2.34% | 21s
+  [512/638] running accuracy 16.80% | 46s
+  [638/638] running accuracy 16.30% | 81s
+================================================================================
+              code/mbpp_easy:   1.10%  (n=91)
+            code/python_math:  46.00%  (n=200)
+             math/arithmetic:   1.50%  (n=200)
+             math/gsm8k_easy:   5.44%  (n=147)
+                 family code:  23.55%
+                 family math:   3.47%
+                 FINAL SCORE:  13.51
+--------------------------------------------------------------------------------
+      inference tokens: mean 256 / max 802 per problem (allowance 16,384; inference FLOPs, not charged: 5.80e+10 per problem)
+            C_pretrain: 1.022e+18 FLOPs ( 34.08% of budget)
+                 C_SFT: 5.072e+16 FLOPs (  1.69% of budget)
+                  C_RL: 0.000e+00 FLOPs (  0.00% of budget)
+               C_total: 1.073e+18 FLOPs ( 35.77% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 81s
+Wrote results/post_sft_20261216_085638_tiny2_mbpp32_lr08_wd50_step_000125.json

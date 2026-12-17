@@ -1,0 +1,59 @@
+2026-12-17 07:47:52,152 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-17 07:47:52,156 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /mnt/c/Users/Administrateur/Documents/EPFL/MA1/ML/CS433-project-build-your-own-llm/run/chatsft_checkpoints/best_model with step 242
+2026-12-17 07:47:55,320 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 12, 'n_head': 6, 'n_kv_head': 6, 'n_embd': 768, 'window_pattern': 'L'}
+2026-12-17 07:52:52,202 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved model parameters to: /mnt/c/Users/Administrateur/Documents/EPFL/MA1/ML/CS433-project-build-your-own-llm/run/chatrl_checkpoints/rl_m1/model_000023.pt
+2026-12-17 07:52:52,206 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Saved metadata to: /mnt/c/Users/Administrateur/Documents/EPFL/MA1/ML/CS433-project-build-your-own-llm/run/chatrl_checkpoints/rl_m1/meta_000023.json
+Autodetected device type: cuda
+RL budget: 1e+06 math tokens + 1e+05 code tokens | sources: ['gsm8k', 'tinygsm', 'mbpp']
+Step 1 | math | mean reward 0.125 | math 5e+04/1e+06 code 0/1e+05 tokens | 25s
+Step 2 | code | mean reward 0.652 | math 5e+04/1e+06 code 4.94e+04/1e+05 tokens | 60s
+Step 3 | math | mean reward 0.152 | math 1.05e+05/1e+06 code 4.94e+04/1e+05 tokens | 76s
+Step 4 | math | mean reward 0.066 | math 1.58e+05/1e+06 code 4.94e+04/1e+05 tokens | 94s
+Step 5 | math | mean reward 0.117 | math 2.1e+05/1e+06 code 4.94e+04/1e+05 tokens | 110s
+Step 6 | math | mean reward 0.152 | math 2.63e+05/1e+06 code 4.94e+04/1e+05 tokens | 127s
+Step 7 | math | mean reward 0.160 | math 3.12e+05/1e+06 code 4.94e+04/1e+05 tokens | 143s
+Step 8 | math | mean reward 0.160 | math 3.62e+05/1e+06 code 4.94e+04/1e+05 tokens | 157s
+Step 9 | math | mean reward 0.082 | math 4.2e+05/1e+06 code 4.94e+04/1e+05 tokens | 174s
+Step 10 | math | mean reward 0.098 | math 4.7e+05/1e+06 code 4.94e+04/1e+05 tokens | 185s
+Step 11 | math | mean reward 0.109 | math 5.26e+05/1e+06 code 4.94e+04/1e+05 tokens | 191s
+Step 12 | code | mean reward 0.688 | math 5.26e+05/1e+06 code 9.61e+04/1e+05 tokens | 213s
+Step 13 | math | mean reward 0.098 | math 5.74e+05/1e+06 code 9.61e+04/1e+05 tokens | 218s
+Step 14 | math | mean reward 0.141 | math 6.29e+05/1e+06 code 9.61e+04/1e+05 tokens | 224s
+Step 15 | math | mean reward 0.062 | math 6.81e+05/1e+06 code 9.61e+04/1e+05 tokens | 229s
+Step 16 | math | mean reward 0.188 | math 7.32e+05/1e+06 code 9.61e+04/1e+05 tokens | 237s
+Step 17 | math | mean reward 0.102 | math 7.79e+05/1e+06 code 9.61e+04/1e+05 tokens | 242s
+Step 18 | math | mean reward 0.109 | math 8.3e+05/1e+06 code 9.61e+04/1e+05 tokens | 248s
+Step 19 | math | mean reward 0.062 | math 8.79e+05/1e+06 code 9.61e+04/1e+05 tokens | 253s
+Step 20 | math | mean reward 0.137 | math 9.26e+05/1e+06 code 9.61e+04/1e+05 tokens | 259s
+Step 21 | math | mean reward 0.211 | math 9.76e+05/1e+06 code 9.61e+04/1e+05 tokens | 264s
+Step 22 | code | mean reward 0.391 | math 9.76e+05/1e+06 code 1.56e+05/1e+05 tokens | 286s
+Step 23 | math | mean reward 0.145 | math 1.03e+06/1e+06 code 1.56e+05/1e+05 tokens | 292s
+Saved /mnt/c/Users/Administrateur/Documents/EPFL/MA1/ML/CS433-project-build-your-own-llm/run/chatrl_checkpoints/rl_m1 step 23: C_RL = 1.259e+15 FLOPs | cumulative 1.122e+18 (37.4% of budget)
+2026-12-17 07:53:22,807 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-17 07:53:22,811 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /mnt/c/Users/Administrateur/Documents/EPFL/MA1/ML/CS433-project-build-your-own-llm/run/chatrl_checkpoints/rl_m1 with step 23
+2026-12-17 07:53:26,100 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 12, 'n_head': 6, 'n_kv_head': 6, 'n_embd': 768, 'window_pattern': 'L'}
+Autodetected device type: cuda
+Model: rl:rl_m1 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [256/638] running accuracy 7.42% | 16s
+  [512/638] running accuracy 25.20% | 39s
+  [638/638] running accuracy 24.61% | 55s
+================================================================================
+              code/mbpp_easy:   2.20%  (n=91)
+            code/python_math:  58.50%  (n=200)
+             math/arithmetic:   4.00%  (n=200)
+             math/gsm8k_easy:  20.41%  (n=147)
+                 family code:  30.35%
+                 family math:  12.20%
+                 FINAL SCORE:  21.28
+--------------------------------------------------------------------------------
+      inference tokens: mean 175 / max 802 per problem (allowance 16,384; inference FLOPs, not charged: 3.93e+10 per problem)
+            C_pretrain: 1.022e+18 FLOPs ( 34.08% of budget)
+                 C_SFT: 9.818e+16 FLOPs (  3.27% of budget)
+                  C_RL: 1.259e+15 FLOPs (  0.04% of budget)
+               C_total: 1.122e+18 FLOPs ( 37.40% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 55s
+Wrote results/rl_m1.json
+Wrote results/rl_m1_outputs.jsonl

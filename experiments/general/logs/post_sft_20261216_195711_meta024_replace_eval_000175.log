@@ -1,0 +1,27 @@
+2026-12-16 22:59:34,181 - nanochat.common - [32m[1mINFO[0m - Distributed world size: 1
+2026-12-16 22:59:34,182 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Loading model from /mnt/c/Users/Administrateur/Documents/EPFL/MA1/ML/CS433-project-build-your-own-llm/run/chatsft_checkpoints/post_sft_20261216_195711_meta024_replace with step 175
+2026-12-16 22:59:37,410 - nanochat.checkpoint_manager - [32m[1mINFO[0m - Building model with config: {'sequence_len': 1024, 'vocab_size': 32768, 'n_layer': 12, 'n_head': 6, 'n_kv_head': 6, 'n_embd': 768, 'window_pattern': 'L'}
+Autodetected device type: cuda
+Model: sft:post_sft_20261216_195711_meta024_replace:000175 | official solver | config: {'num_samples': 1, 'temperature': 0.0, 'top_k': 50, 'max_new_tokens': 512, 'math_aggregation': 'first', 'code_selection': 'first'}
+Evaluating on 638 problems from data/val
+  [256/638] running accuracy 2.34% | 19s
+  [512/638] running accuracy 17.77% | 56s
+  [638/638] running accuracy 17.40% | 91s
+================================================================================
+              code/mbpp_easy:   1.10%  (n=91)
+            code/python_math:  47.00%  (n=200)
+             math/arithmetic:   2.00%  (n=200)
+             math/gsm8k_easy:   8.16%  (n=147)
+                 family code:  24.05%
+                 family math:   5.08%
+                 FINAL SCORE:  14.57
+--------------------------------------------------------------------------------
+      inference tokens: mean 212 / max 624 per problem (allowance 16,384; inference FLOPs, not charged: 4.79e+10 per problem)
+            C_pretrain: 1.022e+18 FLOPs ( 34.08% of budget)
+                 C_SFT: 7.100e+16 FLOPs (  2.37% of budget)
+                  C_RL: 0.000e+00 FLOPs (  0.00% of budget)
+               C_total: 1.093e+18 FLOPs ( 36.45% of budget B=3.0e+18)
+                status: OK, within budget
+     C_data (not in B): 0.000e+00 FLOPs declared for data selection
+Evaluation time: 91s
+Wrote results/post_sft_20261216_195711_meta024_replace_step_000175.json
