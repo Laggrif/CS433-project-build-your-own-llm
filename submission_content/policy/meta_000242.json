@@ -1,0 +1,87 @@
+{
+  "step": 242,
+  "val_bpb": 0.12278650915515525,
+  "model_config": {
+    "sequence_len": 1024,
+    "vocab_size": 32768,
+    "n_layer": 12,
+    "n_head": 6,
+    "n_kv_head": 6,
+    "n_embd": 768,
+    "window_pattern": "L"
+  },
+  "user_config": {
+    "run": "dummy",
+    "device_type": "",
+    "source": "base",
+    "model_tag": "d12_baseline",
+    "model_step": null,
+    "output_tag": "best_model",
+    "load_optimizer": 1,
+    "num_iterations": 300,
+    "max_seq_len": null,
+    "device_batch_size": 32,
+    "batch_size": null,
+    "embedding_lr": null,
+    "unembedding_lr": null,
+    "matrix_lr": null,
+    "init_lr_frac": 0.8,
+    "warmup_ratio": 0.0,
+    "warmdown_ratio": 0.5,
+    "final_lr_frac": 0.0,
+    "eval_every": 200,
+    "eval_tokens": 5242880,
+    "val_every": -1,
+    "val_max_problems": 400,
+    "val_suite": "data/val",
+    "save_every": 0,
+    "mixture": "metamathqa:0.24,mbpp:128,tinygsm_big:2"
+  },
+  "max_seq_len": 1024,
+  "device_batch_size": 32,
+  "batch_size": 512,
+  "total_batch_size": 524288,
+  "compute_ledger": {
+    "stages": [
+      {
+        "uid": "867b370a949d408b984fa687f57ee0db",
+        "stage": "base_train",
+        "flops": 1.0224174872553062e+18,
+        "finished_at": "2026-12-09T22:37:05+00:00",
+        "run": "dummy",
+        "model_tag": "d12_baseline",
+        "step": 2520,
+        "tokens": 1321205760,
+        "mixture": {
+          "fineweb": 1.0
+        },
+        "init_from": null,
+        "data": {
+          "pretrain": {
+            "fineweb": "3ffcc40e161ce26cbef6b1763f875fc4f33e110477c2b31a6499bd20cfb19c98"
+          }
+        }
+      },
+      {
+        "uid": "3485e7f21d224098bf8de25021bfc658",
+        "stage": "sft",
+        "flops": 9.81845364745175e+16,
+        "finished_at": "2026-12-17T06:41:05+00:00",
+        "run": "dummy",
+        "model_tag": "best_model",
+        "step": 242,
+        "tokens": 126877696,
+        "mixture": "metamathqa:0.24,mbpp:128,tinygsm_big:2",
+        "parent": "base:d12_baseline:None",
+        "data": {
+          "sft": {
+            "metamathqa": "1fdb072cdec5bb5d8d6828afb5f072eff7a1534bb000bea9e7466200befcc579",
+            "mbpp": "2d5be3e88b3a1f3457af81577a88e555e638997e4c8a1dcabb427d5807db3d76",
+            "tinygsm_big": "007f96a946a2c4a455b4323d58a93561e650d2b39a50fd54dda8e92fa5addaf3"
+          }
+        }
+      }
+    ],
+    "train_flops": 1.1206020237298237e+18
+  }
+}

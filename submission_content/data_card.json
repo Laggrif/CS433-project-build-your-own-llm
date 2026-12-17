@@ -1,0 +1,53 @@
+{
+  "team": "Ghulam Rrustemi, Michele De Luca, Ugo Novello",
+  "sources": [
+    {
+      "name": "fineweb",
+      "kind": "pretrain",
+      "spec": {
+        "registry": "fineweb",
+        "num_shards": 4
+      },
+      "train_docs": 4182360,
+      "contaminated_removed": 0,
+      "data_flops": 0.0,
+      "how_used": "Used for pretraining the base model and the tokenizer."
+    },
+    {
+      "name": "mbpp",
+      "kind": "sft",
+      "spec": {
+        "registry": "mbpp"
+      },
+      "train_docs": 446,
+      "contaminated_removed": 5,
+      "data_flops": 0.0,
+      "how_used": "Used for SFT fine-tuning to improve code generation capabilities."
+    },
+    {
+      "name": "metamathqa",
+      "kind": "sft",
+      "spec": {
+        "registry": "metamathqa"
+      },
+      "train_docs": 233209,
+      "contaminated_removed": 0,
+      "data_flops": 0.0,
+      "how_used": "Used for SFT fine-tuning to improve mathematical reasoning capabilities."
+    },
+    {
+      "name": "tinygsm_big",
+      "kind": "sft",
+      "spec": {
+        "registry": "tinygsm",
+        "max_docs": 210000
+      },
+      "train_docs": 210000,
+      "contaminated_removed": 1,
+      "data_flops": 0.0,
+      "how_used": "Used for SFT fine-tuning to improve general chat capabilities."
+    }
+  ],
+  "notes": "",
+  "data_flops": 0.0
+}
